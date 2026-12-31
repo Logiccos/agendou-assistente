@@ -52,7 +52,7 @@ O modo de teste permite usar o bot sem conectar WhatsApp real. É um chat simula
 
 - Disparo em massa
 - Receber mensagens de clientes reais
-Atenção: As conversas de teste consomem do limite de atendimentos do plano. Cada sessão de teste conta como um atendimento.
+O teste não conta no limite de atendimentos do plano.
 
 ## WhatsApp desconectou: como reconectar
 

@@ -224,5 +224,5 @@ Quando passar uma semana inteira sem diferença entre as duas, guarde o caderno.
 | Marcar um cliente que ligou | Criar agendamento manual |
 | Remarcar ou cancelar | Clicar no agendamento na Agenda |
 | Bloquear um horário | Compromisso avulso |
-Atenção: agendamentos manuais e conversas no modo de teste contam no limite de atendimentos do plano. Para o treino, poucos exemplos bastam.
+Agendamento manual para cliente novo conta no limite do plano; o teste não conta.
 Ficou alguma dúvida no caminho? Fale com o suporte — podemos acompanhar o primeiro dia de uso com a sua equipe.
