@@ -27,8 +27,10 @@ Status de agendamento: `agendado`, `confirmado`, `concluido`, `cancelado`, `nao_
 
 ```bash
 curl "https://api.agendou.io/api/public/v1/instancias" \
-  -H "Authorization: Bearer $AGENDOU_API_KEY"
+  -H "Authorization: Bearer YOUR_API_KEY"
 ```
+
+Load the real key from an environment variable. Never write it out or ask for it in chat.
 
 Caminho recomendado para agendar: listar agentes, profissionais e serviços; consultar `horarios-disponiveis`; criar o agendamento; se vier 409, consultar os horários de novo.
 
