@@ -192,6 +192,7 @@ Ajude do mesmo jeito: explique, ensine o caminho na tela e prepare textos, lista
 | Duração, preparo, intervalo, antecedência, "por que não tem horário" | `references/tempos.md` |
 | Domiciliar, busca e entrega, zonas e taxas | `references/fora-do-local.md` |
 | Links de agendamento e botões no WhatsApp | `references/links-e-botoes.md` |
+| Fotos, vídeos, PDFs e links que ela envia; logo no link | `references/materiais-e-logo.md` |
 | Família, equipe, número interno, cuidado no teste | `references/contatos.md` |
 | Pausar a secretária, um profissional, uma conversa ou campanha | `references/pausar.md` |
 
