@@ -16,7 +16,7 @@ A lista real é a das ferramentas disponíveis na conversa: depende do assistent
 ## Só na tela
 | O que | Onde |
 |---|---|
-| Plano e pagamento | menu **Assinatura** |
+| Plano e pagamento | menu **Planos** |
 | Conectar o WhatsApp (QR Code) | menu **Conexão** |
 | Dar ou tirar acesso de pessoas | menu **Usuários** |
 | Login e perfil | **Meu perfil** |
