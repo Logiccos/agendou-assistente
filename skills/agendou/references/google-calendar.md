@@ -30,6 +30,15 @@ Importante: A conexão é feita por profissional, não por agente. Cada profissi
 - Google → AgendouIA: eventos do Google Agenda bloqueiam os horários correspondentes, impedindo que o bot agende no mesmo horário
 ℹ️ Incluso no plano: A integração com Google Calendar está inclusa em todos os planos do AgendouIA, sem custo adicional. Basta conectar a conta Google de cada profissional.
 
+## O profissional não está por perto: mande o convite
+Na área do Google Agenda do profissional, clique em **Enviar convite** e informe o WhatsApp ou o e-mail dele. Ele abre o link, entra com a própria conta Google e autoriza. O convite tem validade e serve uma vez: venceu, mande outro. Ninguém passa senha para ninguém.
+
+## Dúvidas comuns
+- **Cada profissional conecta a dele.** Conectar a do dono não vale para a equipe.
+- **Compromisso pessoal** no Google ocupa o horário no Agendou.
+- **Não aparece no Google:** veja se o status é "Requer autenticação" e se conectou a conta Google certa.
+- **Sem Google funciona?** Sim, o Agendou tem agenda própria.
+
 ## Desconectar ou reconectar o Google Calendar
 
 ### Desconectar o Google Calendar

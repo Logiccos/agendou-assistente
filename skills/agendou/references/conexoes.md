@@ -9,6 +9,10 @@
 | **API e avisos automáticos** | Ligar com sistema próprio, site ou CRM. | **Integrações**. Detalhes: api.md |
 | **Aplicativo** | Acompanhar e assumir conversas pelo celular. | Android e iPhone. A configuração é pelo navegador. |
 
+## Outra pessoa vai conectar
+- **Google Agenda:** existe convite por link. Veja google-calendar.md.
+- **WhatsApp:** não há convite por link. Quem está com o celular do negócio precisa estar com a tela **Conexão** aberta em outro aparelho para ler o QR Code. Se for alguém da equipe, o administrador dá o acesso em **Usuários**. Nunca mande foto do QR Code: ele vence e dá acesso ao WhatsApp.
+
 ## O que indicar
 Olhe primeiro o que já está ligado (**situacao_whatsapp**, **ver_agentes**). Sugira uma conexão por vez, pelo problema da pessoa:
 - Cliente sem resposta: WhatsApp.

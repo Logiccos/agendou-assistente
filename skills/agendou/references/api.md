@@ -22,6 +22,8 @@ Para sistemas próprios (site, ERP, CRM). Para usar pelo Claude ou ChatGPT, o co
 | GET `/{instance_id}/horarios-disponiveis` | horários livres | `profissional_id`, `servico_id`, `data` |
 | GET `/{instance_id}/clientes` | procurar | `telefone`, `nome`, `page`, `limit` |
 | POST `/{instance_id}/clientes` | criar | `nome` e `telefone` obrigatórios |
+| PUT `/{instance_id}/clientes/{id}` | atualizar | `nome`, `telefone`, `email`, `codigo_pais` (pelo menos um); 409 = já existe outro cliente com esse WhatsApp |
+| POST `/{instance_id}/webhook/chatbot` | outro chatbot repassa a mensagem do cliente | obrigatórios: `telefone`, `mensagem`; opcional: `acao` (`agendar`, `consultar`, `cancelar`, `transferir`). Devolve `resposta` e `acao_executada` |
 
 Status de agendamento: `agendado`, `confirmado`, `concluido`, `cancelado`, `nao_compareceu`.
 
@@ -42,7 +44,13 @@ Caminho recomendado para agendar: listar agentes, profissionais e serviços; con
 | 409 | horário ocupado | oferecer outro |
 | 429 | limite de uso | esperar e tentar com intervalo crescente |
 
-O limite por minuto depende do plano. A API não faz pagamento, troca de plano, exclusão de dados, gestão de usuários nem conexão de WhatsApp.
+Resposta certa vem como `{"success": true, "data": ...}`; listas trazem `pagination` (`page`, `limit`, `total`, `total_pages`). Erro vem com `success: false`, `error`, `message` e, às vezes, `details` por campo. Documentação completa: https://agendou.io/api-docs
+
+Limite por minuto: Grátis 30, Essencial 60, Profissional 120, Business 300. Passou, responde 429.
+
+A chave vale para uma empresa só. Vazou: a pessoa apaga e cria outra em **Integrações**.
+
+Quem não programa: explique o que dá para fazer com um exemplo ("o site mostra seus horários livres e o cliente marca por lá") e escreva o pedido pronto para o programador, com os caminhos que ele vai usar. Quem programa: entregue o exemplo na linguagem dele, com a chave lida de variável de ambiente. A API não faz pagamento, troca de plano, exclusão de dados, gestão de usuários nem conexão de WhatsApp.
 
 ## Aviso de lembretes (webhook)
 Em **Conexão › ChatBot** ou **Integrações**, informe um endereço HTTPS que responda 200. O Agendou envia um POST com `event: "appointment_reminder"`, `tipo` (`30d`, `7d`, `48h`, `150min`), `deal_id`, `cliente`, `data_agendada`, `profissional` e `servico`.
