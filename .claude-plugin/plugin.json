@@ -1,0 +1,21 @@
+{
+  "name": "agendou",
+  "version": "1.0.0",
+  "description": "Especialista oficial do Agendou: tira dúvidas, ensina, configura, analisa a agenda e resolve problemas da sua secretária virtual no WhatsApp.",
+  "author": {
+    "name": "Logiccos",
+    "email": "atendimento@agendouia.com",
+    "url": "https://agendou.io"
+  },
+  "homepage": "https://agendou.io",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "agendou",
+    "agenda",
+    "agendamento",
+    "whatsapp",
+    "scheduling",
+    "appointments"
+  ],
+  "privacyPolicyUrl": "https://agendou.io/privacy"
+}

@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "agendou": { "type": "http", "url": "https://ia.agendou.io/mcp" }
+  }
+}
