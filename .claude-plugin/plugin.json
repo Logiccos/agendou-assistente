@@ -17,5 +17,10 @@
     "scheduling",
     "appointments"
   ],
-  "privacyPolicyUrl": "https://agendou.io/privacy"
+  "privacyPolicyUrl": "https://agendou.io/privacy",
+  "displayName": "Agendou",
+  "repository": "https://github.com/Logiccos/agendou-assistente",
+  "supportUrl": "https://agendou.io/central-ajuda",
+  "documentationUrl": "https://agendou.io/tutoriais",
+  "termsOfServiceUrl": "https://agendou.io/termos"
 }
